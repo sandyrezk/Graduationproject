@@ -1,27 +1,149 @@
-# GpProject
+# 🚀 PREP EDGE — Task Management Web Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.9.
+A modern and responsive task management web application built with **Angular** and **Firebase** to help users efficiently organize, track, and manage their daily tasks.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 📌 Overview
 
-## Code scaffolding
+**PREP EDGE** is designed to provide a simple yet powerful productivity experience. It allows users to create, manage, and monitor tasks بسهولة مع واجهة استخدام سلسة وسريعة.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🛠️ Tech Stack
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+* **Frontend:** Angular
+* **Backend & Database:** Firebase (Firestore)
+* **Authentication:** Firebase Auth
+* **Deployment (optional):** Firebase Hosting
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## ✨ Features
 
-## Running end-to-end tests
+* ✅ Clean, modern, and responsive UI
+* ✅ User authentication (Register / Login)
+* ✅ Create, update, and delete tasks
+* ✅ Real-time database updates with Firebase
+* ✅ Smooth and optimized performance
+* ✅ Organized and scalable project structure
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## 📸 Screenshots
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+> Add screenshots or GIFs here to showcase your UI
+> (Example: Dashboard, Task Creation, Login Page)
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/prep-edge.git
+cd prep-edge
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the development server
+
+```bash
+ng serve
+```
+
+Open your browser and go to:
+
+```
+http://localhost:4200
+```
+
+---
+
+## 🔑 Firebase Configuration
+
+1. Go to [Firebase Console](https://console.firebase.google.com/)
+2. Create a new project
+3. Enable:
+
+   * Authentication (Email/Password)
+   * Firestore Database
+4. Copy your Firebase configuration
+5. Add it to:
+
+```
+src/environments/environment.ts
+```
+
+Example:
+
+```ts
+export const environment = {
+  production: false,
+  firebaseConfig: {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_PROJECT_ID.appspot.com",
+    messagingSenderId: "XXXXXX",
+    appId: "XXXXXX"
+  }
+};
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+ ├── app/
+ │   ├── components/
+ │   ├── pages/
+ │   ├── services/
+ │   ├── models/
+ │   └── app.module.ts
+ ├── assets/
+ └── environments/
+```
+
+---
+
+## 🎯 Future Improvements
+
+* ⏰ Task deadlines and reminders
+* 📌 Task prioritization
+* 🌙 Dark mode
+* 🔔 Notifications system
+* 📱 Mobile optimization enhancements
+
+---
+
+## 👩‍💻 Author
+
+**Sandy Rezk**
+Frontend Developer
+
+---
+
+## ⭐ Project Status
+
+✔ Completed as a Graduation Project
+🏆 Achieved **Excellent Grade**
+
+---
+
+## 💡 Final Note
+
+This project demonstrates strong skills in **Angular**, **Firebase**, UI/UX design, and frontend architecture, along with effective teamwork and problem-solving abilities.
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
+
